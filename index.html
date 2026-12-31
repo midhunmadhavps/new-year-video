@@ -1,5 +1,18 @@
 
-<video controls playsinline width="90%" style="max-width:800px;border-radius:15px;">
+<!-- <video controls playsinline width="90%" style="max-width:800px;border-radius:15px;">
   <source src="newyear.mp4" type="video/mp4">
   Your browser does not support video.
+</video> -->
+<video
+  id="newYearVideo"
+  controls
+  playsinline
+  style="width:100%; max-width:100%; border-radius:15px;"
+>
+  <source src="newyear.mp4" type="video/mp4">
 </video>
+
+<button onclick="document.getElementById('newYearVideo').requestFullscreen()">
+  ⛶ Watch Fullscreen
+</button>
+
